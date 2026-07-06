@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CGPA Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>CGPA Calculator</h1>
+    <h2>Current Semester</h2>
+
+    <input type="number" id="creditsInput" placeholder="Credits">
+    <input type="number" id="gradeInput" placeholder="Grade Point">
+    <button id="addSubjectBtn">Add Subject</button>
+
+    <ul id="subjectlist"></ul>
+    <p>Semester GPA: <span id="gpaDisplay">-</span></p>
+    <button id="finishSemBtn">Finish Semester</button>
+
+    <h2>Overall</h2>
+    <p>CGPA: <span id="cgpaDisplay">-</span></p>
+
+    <h2>What-If Mode</h2>
+
+    <input type="number" id="whatIfCredits" placeholder="Future Credits">
+    <input type="number" id="whatIfGPA" placeholder="Future GPA">
+    <button onclick="calculateWhatIf()">Simulate</button>
+
+    <p>Projected CGPA: <span id="whatIfResult">-</span></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
