@@ -1,0 +1,181 @@
+:root {
+    --bg: #0d0d0f;
+    --card: #17181c;
+    --border: #2a2b30;
+    --gold: #d4af37;
+    --text: #f2f2f2;
+    --muted: #9a9a9a;
+    --done: #d4af37;
+    --miss: #2a2b30;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+h1 {
+    color: var(--gold);
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+}
+
+.subtitle {
+    color: var(--muted);
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+.add-habit-box {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+.add-habit-box input {
+    flex: 1;
+    padding: 12px 14px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text);
+    font-size: 14px;
+}
+
+.add-habit-box input:focus {
+    outline: none;
+    border-color: var(--gold);
+}
+
+.add-habit-box button {
+    background: var(--gold);
+    color: #0d0d0f;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.add-habit-box button:hover {
+    opacity: 0.9;
+}
+
+.habit-list {
+    width: 100%;
+    max-width: 700px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.placeholder {
+    color: var(--muted);
+    text-align: center;
+    padding: 40px;
+}
+
+.habit-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.habit-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.habit-name {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.habit-streak {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.habit-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.mark-today-btn {
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.mark-today-btn.done {
+    background: var(--gold);
+    color: #0d0d0f;
+}
+
+.delete-btn {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.delete-btn:hover {
+    border-color: #c0392b;
+    color: #c0392b;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 6px;
+}
+
+.day-cell {
+    aspect-ratio: 1;
+    border-radius: 4px;
+    background: var(--miss);
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 9px;
+    color: var(--muted);
+}
+
+.day-cell.done {
+    background: var(--done);
+    color: #0d0d0f;
+    font-weight: 700;
+    border-color: var(--gold);
+}
+
+.day-cell.today {
+    box-shadow: 0 0 0 2px var(--gold) inset;
+}
