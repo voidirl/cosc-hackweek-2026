@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Color Blindness Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Color Blindness Simulator</h1>
+    <p class="subtitle">Upload an image and preview it under different color vision deficiencies</p>
+
+    <div class="upload-box">
+        <label class="upload-label" for="fileInput">📁 Click to upload an image</label>
+        <input type="file" id="fileInput" accept="image/*">
+    </div>
+
+    <div class="modes" id="modes">
+        <button class="mode-btn active" data-mode="normal">Normal</button>
+        <button class="mode-btn" data-mode="protanopia">Protanopia</button>
+        <button class="mode-btn" data-mode="deuteranopia">Deuteranopia</button>
+        <button class="mode-btn" data-mode="tritanopia">Tritanopia</button>
+        <button class="mode-btn" data-mode="achromatopsia">Achromatopsia</button>
+    </div>
+
+    <div class="canvas-area" id="canvasArea">
+        <div class="placeholder">Upload an image to get started</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

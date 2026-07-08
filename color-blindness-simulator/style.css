@@ -1,0 +1,137 @@
+:root {
+    --bg: #0d0d0f;
+    --card: #17181c;
+    --border: #2a2b30;
+    --gold: #d4af37;
+    --text: #f2f2f2;
+    --muted: #9a9a9a;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+h1 {
+    color: var(--gold);
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+}
+
+p.subtitle {
+    color: var(--muted);
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+.upload-box {
+    border: 2px dashed var(--border);
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 25px;
+    background: var(--card);
+    transition: border-color 0.2s;
+}
+
+.upload-box:hover {
+    border-color: var(--gold);
+}
+
+.upload-box input {
+    display: none;
+}
+
+.upload-label {
+    cursor: pointer;
+    color: var(--gold);
+    font-weight: 600;
+}
+
+.modes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.mode-btn {
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.mode-btn:hover {
+    border-color: var(--gold);
+}
+
+.mode-btn.active {
+    background: var(--gold);
+    color: #0d0d0f;
+    font-weight: 700;
+    border-color: var(--gold);
+}
+
+.canvas-area {
+    display: flex;
+    gap: 24px;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 1100px;
+}
+
+.canvas-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.canvas-card h3 {
+    margin: 0 0 10px;
+    color: var(--muted);
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+canvas {
+    max-width: 100%;
+    border-radius: 8px;
+    display: block;
+    background: #000;
+}
+
+.placeholder {
+    color: var(--muted);
+    padding: 60px 20px;
+}
+
+.hidden {
+    display: none;
+}
