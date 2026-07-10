@@ -1,0 +1,14 @@
+# Print all prime numbers between 2 and 30
+for (let num = 2; num <= 30; num = num + 1) {
+    let isPrime = true;
+    let d = 2;
+    while (d * d <= num) {
+        if (num % d == 0) {
+            isPrime = false;
+        }
+        d = d + 1;
+    }
+    if (isPrime == true) {
+        print(num);
+    }
+}
